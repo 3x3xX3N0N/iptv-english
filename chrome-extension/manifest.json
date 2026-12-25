@@ -1,0 +1,32 @@
+{
+  "manifest_version": 3,
+  "name": "Hard Refresh & Clear",
+  "version": "1.0",
+  "description": "Clear cache, cookies, and perform a hard refresh for the current page with one click",
+  "permissions": [
+    "browsingData",
+    "cookies",
+    "tabs",
+    "activeTab",
+    "storage"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icon16.svg",
+      "48": "icon48.svg",
+      "128": "icon128.svg"
+    }
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "icons": {
+    "16": "icon16.svg",
+    "48": "icon48.svg",
+    "128": "icon128.svg"
+  }
+}

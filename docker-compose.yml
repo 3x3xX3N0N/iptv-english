@@ -1,0 +1,10 @@
+version: '3.8'
+
+services:
+  channel-processor:
+    build: .
+    container_name: iptv-channel-processor
+    volumes:
+      - ./output:/app/output
+    environment:
+      - LOG_LEVEL=INFO

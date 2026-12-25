@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <style>
+    body {
+      width: 300px;
+      padding: 20px;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      margin: 0;
+    }
+    
+    h2 {
+      margin: 0 0 15px 0;
+      color: white;
+      font-size: 18px;
+      text-align: center;
+    }
+    
+    .button-container {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    
+    button {
+      padding: 12px 20px;
+      font-size: 14px;
+      font-weight: bold;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      color: white;
+    }
+    
+    #clearAll {
+      background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+      box-shadow: 0 4px 15px rgba(245, 87, 108, 0.4);
+    }
+    
+    #clearAll:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(245, 87, 108, 0.6);
+    }
+    
+    #clearAll:active {
+      transform: translateY(0);
+    }
+    
+    #clearCache {
+      background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+      box-shadow: 0 4px 15px rgba(79, 172, 254, 0.4);
+    }
+    
+    #clearCache:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(79, 172, 254, 0.6);
+    }
+    
+    #clearCookies {
+      background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);
+      box-shadow: 0 4px 15px rgba(67, 233, 123, 0.4);
+    }
+    
+    #clearCookies:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(67, 233, 123, 0.6);
+    }
+    
+    #status {
+      margin-top: 15px;
+      padding: 10px;
+      text-align: center;
+      border-radius: 5px;
+      font-size: 12px;
+      background: rgba(255, 255, 255, 0.2);
+      color: white;
+      display: none;
+    }
+    
+    #status.show {
+      display: block;
+    }
+    
+    .info {
+      margin-top: 15px;
+      padding: 10px;
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 5px;
+      font-size: 11px;
+      color: rgba(255, 255, 255, 0.9);
+      line-height: 1.4;
+    }
+  </style>
+</head>
+<body>
+  <h2>🔄 Hard Refresh & Clear</h2>
+  
+  <div class="button-container">
+    <button id="clearAll">
+      🚀 CLEAR ALL & HARD REFRESH
+    </button>
+    
+    <button id="clearCache">
+      🗑️ Clear Cache Only
+    </button>
+    
+    <button id="clearCookies">
+      🍪 Clear Cookies Only
+    </button>
+  </div>
+  
+  <div id="status"></div>
+  
+  <div class="info">
+    <strong>Clear All:</strong> Removes cache, cookies, local storage, and performs a hard refresh for the current page.
+  </div>
+  
+  <script src="popup.js"></script>
+</body>
+</html>
